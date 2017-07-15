@@ -40,8 +40,7 @@ Here is some info on the options we see above
 
 **x,y,z** - Tells WorldSchematics the location of the block in the schematic. Do not change this.
 
-**mobs** - What this does changes depending on what **type** is set to. Right now, it just changes the type of mob the spawner block will spawn. If nothing is put here, the spawner will just spawn whatever mob it was set to when the schematic was created.
-
+**mobs** - What this does changes depending on what **type** is set to. Right now, it just changes the type of mob the spawner block will spawn. If nothing is put here, the spawner will just spawn whatever mob it was set to when the schematic was created. When we change the **type** to _mythicmob_, this will determine which mob from MythicMobs it will spawn. If you put more than one mob here the plugin will choose one at random to be spawned.
 **properties** - What this does changes depending on what **type** is set to. There are many options and they will be explained below.
 
 
