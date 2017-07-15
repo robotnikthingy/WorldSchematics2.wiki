@@ -70,9 +70,9 @@ So now when the schematic is spawned, the Spawner Block will be removed and in i
 You can also add some customization by configuring the **properties** section. Here are some configuration options you can add to the **properties** section
 
 
-**moblevel:** /<level/> - sets the level of the mob when spawned
+**moblevel:** \<level\> - sets the level of the mob when spawned
 
-**amount:** /<number/> - sets the amount of the mob which will be spawned
+**amount:** \<number\> - sets the amount of the mob which will be spawned
 
 
 For example, the below config will spawn 5 level 2 SkeletalMinions's
