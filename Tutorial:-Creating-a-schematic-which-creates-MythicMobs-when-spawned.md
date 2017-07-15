@@ -24,13 +24,21 @@ For the example schematic from above, it will look like this
 
 
 `Blocks:
+
   BlockNBT1:
+
     type: spawner
+
     x: 4
+
     y: 2
+
     z: 4
+
     mobs: {}
+
     properties: {}
+
 `
 
 Here is some info on the options we see above
@@ -51,13 +59,21 @@ Since we want the plugin to spawn a mob from MythicMob, we will set **type** to 
 In this example, we will use the SkeletonKing mob which comes with MythicMobs. The config will now look like this.
 
 `Blocks:
+
   BlockNBT1:
+
     type: mythicmob
+
     x: 4
+
     y: 2
+
     z: 4
+
     mobs:
+
     - SkeletonKing
+
     properties: {}
 `
 
