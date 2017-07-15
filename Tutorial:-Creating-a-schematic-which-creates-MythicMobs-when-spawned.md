@@ -22,24 +22,16 @@ Next, we need to configure the -blockdata file, which is named <insert schematic
 
 For the example schematic from above, it will look like this
 
-
-`Blocks:
-
+```yaml
+Blocks:
   BlockNBT1:
-
     type: spawner
-
     x: 4
-
     y: 2
-
     z: 4
-
     mobs: {}
-
     properties: {}
-
-`
+```
 
 Here is some info on the options we see above
 
@@ -58,24 +50,17 @@ Since we want the plugin to spawn a mob from MythicMob, we will set **type** to 
 
 In this example, we will use the SkeletonKing mob which comes with MythicMobs. The config will now look like this.
 
-`Blocks:
-
+```yaml
+Blocks:
   BlockNBT1:
-
     type: mythicmob
-
     x: 4
-
     y: 2
-
     z: 4
-
     mobs:
-
     - SkeletonKing
-
     properties: {}
-`
+```
 
 So now when the schematic is spawned, the Spawner Block will be removed and in its place will be the SkeletonKing mob
 
@@ -89,7 +74,8 @@ You can also add some customization by configuring the **properties** section. H
 
 For example, the below config will spawn 5 level 2 SkeletalMinions's
 
-`Blocks:
+```yaml
+Blocks:
   BlockNBT1:
     type: mythicmob
     x: 4
@@ -100,4 +86,5 @@ For example, the below config will spawn 5 level 2 SkeletalMinions's
     properties:
     -moblevel:2
     -amount:5
-`
+
+```
