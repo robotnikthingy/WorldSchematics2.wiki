@@ -72,25 +72,25 @@ Note: If you want to modify the spawner using MythicMobs, its config can be foun
 You can also add some customization by configuring the **properties** section. Here are some configuration options you can add to the **properties** section
 
 
-**checkforplayers:** <true/false> - Whether or not players must be near the spawner for it to “activate”
+**checkforplayers:** \<true/false\> - Whether or not players must be near the spawner for it to “activate”
 
-**cooldown:** <number> - This the amount of time in seconds that the spawner waits after a mob has been spawned before it kicks off the warmup timer. 
+**cooldown:** \<number\> - This the amount of time in seconds that the spawner waits after a mob has been spawned before it kicks off the warmup timer. 
 
-**group:** <group name> -  This sets the group name for the spawner
+**group:** \<group name\> -  This sets the group name for the spawner
 
-**leashrange:** <true/false> -  This is the max distance that a mob can move from its spawn location before it is teleported back to where it came from.
+**leashrange:** \<true/false\> -  This is the max distance that a mob can move from its spawn location before it is teleported back to where it came from.
 
-**healonleash:** <true/false> -  Whether the mob should heal to full health when it leashes back to its spawner
+**healonleash:** \<true/false\> -  Whether the mob should heal to full health when it leashes back to its spawner
 
-**maxmobs:** <number> - This is the max number of mobs that can be spawned and existing in the world for this spawner.
+**maxmobs:** \<number\> - This is the max number of mobs that can be spawned and existing in the world for this spawner.
 
-**moblevel:** <level> - This is the level of the mob that should spawn from this spawner. Mob must have level configuration for this to work. Can only be a single level.
+**moblevel:** \<level\> - This is the level of the mob that should spawn from this spawner. Mob must have level configuration for this to work. Can only be a single level.
 
-**mobsperspawn:** <number> - This is the number of mobs spawned each time the spawner spawns a mob. This is limited by the maxmobs settings.
+**mobsperspawn:** \<number\> - This is the number of mobs spawned each time the spawner spawns a mob. This is limited by the maxmobs settings.
 
-**radius:** <radius> - This is the radius around the spawner at which the mob can spawn. setting to 0 will cause the mob to spawn exactly on its spawner. Setting it to 5 will allow the mob to spawn anywhere within a 5 block radius of the spawner.
+**radius:** \<radius\> - This is the radius around the spawner at which the mob can spawn. setting to 0 will cause the mob to spawn exactly on its spawner. Setting it to 5 will allow the mob to spawn anywhere within a 5 block radius of the spawner.
 
-**showflames** <true/false> - Set this to true to show flames around the spawner. Useful for debugging purposes.
+**showflames:** \<true/false\> - Set this to true to show flames around the spawner. Useful for debugging purposes.
 
 
 For example, the below config will create a spawner which spawns 3 level 2 SkeletalMinions's each time it activates, and will spawn them in a radius of 12 blocks.
