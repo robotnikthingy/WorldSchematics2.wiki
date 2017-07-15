@@ -105,8 +105,8 @@ Blocks:
     mobs:
     - SkeletalMinion
     properties:
-    - moblevel:2
-    - mobsperspawn:5
+    - moblevel: 2
+    - mobsperspawn: 5
     - radius: 12
 
 ```
