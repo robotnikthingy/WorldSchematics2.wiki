@@ -18,13 +18,13 @@ Options:
 
 ```
 
-# Adding Loot
+# Adding a simple Loot Item
 
 Now we need to add our loot. In the loot table file, we will go and add a diamond sword
 
 ```yaml
 Loot:
-  SomeItemNameHere: #you can name this part whatever you want
+  Item1: #you can name this part whatever you want
     Type: item
     Material: DIAMOND_SWORD
     Chance: 10
@@ -40,15 +40,65 @@ Options:
 
 So lets explain what these options we added do
 
-**SomeItemNameHere:** - this is just used by the plugin to tell it this is a stack of items we are adding. You can name it whatever you want, just make sure its not named the same as another item
+**Item1:** - this is just used by the plugin to tell it this is a stack of items we are adding. You can name it whatever you want, just make sure its not named the same as another item. For this example though, we will simply call it **Item1**
 
 **Type:** - This tells the plugin what type of item this is. Since this an item from regular Minecraft, we will put **item** here. Other options include **crackshotitem** and **mythicitem**, which tells the plugin this item is from crackshot of mythicmobs. More on this later.
 
-**Material:** - This determined what the item is. We used **DIAMOND_SWORD** since we want to use a diamond sword. This will accept any item listed in spigots list of Material items here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+**Material:** - This determined what the item is. We used **DIAMOND_SWORD** since we want to use a diamond sword. This will accept any item listed in spigots list of Material items here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html  **Note**: If you want to use Item ID's instead, you can replace **Material:** with **ID:** and put an item ID in instead.
 
 **Chance:** - This determines the chance of this item appearing. This uses a weighted chance system, and since there are no other items in the config right now that means a diamond sword will be be included in the chest 100% of the time.
 
 **MinAmount:** and **MaxAmount**: This determines how many of this item to include in the item stack. It will be anywhere between **MinAmount** and **MaxAmount**
 
+**MaxItems: and **MinItems:** This determines the Maximum and Minimum amount of items which will appear in this chest. The amount that will appear in the chest will be anywhere between MaxItems and MinItems
+
+Now lets say we wanted the Diamond sword to be rare, and want there to be a bunch of common items more likely to appear instead. We will change the Loot Table to have some common items such as Cobblestone, Iron Ingots, Gold Ingots, Apples, and Melon Slices. 
+
+
+```yaml
+Loot:
+  Item1:
+    Type: item
+    Material: DIAMOND_SWORD
+    Chance: 5
+    MinAmount: 1
+    MaxAmount: 1
+  Item2:
+    Type: item
+    Material: COBBLESTONE
+    Chance: 80
+    MinAmount: 10
+    MaxAmount: 30
+  Item3:
+    Type: item
+    Material: MELON
+    Chance: 80
+    MinAmount: 5
+    MaxAmount: 5
+  Item4:
+    Type: item
+    Material: APPLE
+    Chance: 40
+    MinAmount: 1
+    MaxAmount: 5
+  Item5:
+    Type: item
+    Material: IRON_INGOT
+    Chance: 30
+    MinAmount: 1
+    MaxAmount: 5
+  Item5:
+    Type: item
+    Material: GOLD_INGOT
+    Chance: 30
+    MinAmount: 1
+    MaxAmount: 3
+Options:
+  #MaxItems - the maximum amount of items which will be placed in the chest
+  #MinItems - the minimum amount of items which will be placed in the chest
+  MaxItems: 20
+  MinItems: 10
+
+```
 
 Rest of article still in progress
