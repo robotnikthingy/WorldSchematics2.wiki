@@ -11,7 +11,7 @@ Blocks:
     y: 1
     z: 6
     mobs:
-   - ZOMBIE
+    - ZOMBIE
     - ENDERMAN
     - CREEPER
     #any additional properties or options would go here, otherwise you can leave it blank
@@ -31,7 +31,7 @@ Blocks:
     y: 1
     z: 6
     mobs:
-   - ZOMBIE
+    - ZOMBIE
     - ENDERMAN
     - CREEPER
     properties:
@@ -62,7 +62,7 @@ Blocks:
     z: 0
     #The plugin will randomly select a mob from this list and set the spawner to spawn it
     mobs:
-   - LesserSkeleton
+    - LesserSkeleton
     - ZombieMinion
     - SkeletonMinion
     properties:
@@ -88,7 +88,7 @@ Blocks:
     #you just need to put the name of the loot table file in the list below and the plugin will randomly choose one
     #from the list
     loottables:
-   - EpicLoot1
+    - EpicLoot1
     - EpicLoot2
     - EpicLoot3
     properties:
