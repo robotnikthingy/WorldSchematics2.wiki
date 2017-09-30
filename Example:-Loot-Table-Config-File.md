@@ -76,3 +76,25 @@ Options:
   MaxItems: 15
   MinItems: 2
 ```
+
+# Example with head using a custom texture
+
+```yaml
+
+Loot:
+#has a chance of placing a stack of between 1-5 stone blocks in the chest
+  #has a chance of placing a stack of between 1-3 of Notch's head
+  Gun:
+    Type: item
+    Material: SKULL_ITEM
+    Data: 3
+    Chance: 20
+    MinAmount: 1
+    MaxAmount: 3
+    PlayerTexture: Notch
+Options:
+  #MaxItems - the maximum amount of items which will be placed in the chest
+  #MinItems - the minimum amount of items which will be placed in the chest
+  MaxItems: 5
+  MinItems: 2
+```
