@@ -84,7 +84,7 @@ Options:
 Loot:
 #has a chance of placing a stack of between 1-5 stone blocks in the chest
   #has a chance of placing a stack of between 1-3 of Notch's head
-  Gun:
+  NotchsHead:
     Type: item
     Material: SKULL_ITEM
     Data: 3
