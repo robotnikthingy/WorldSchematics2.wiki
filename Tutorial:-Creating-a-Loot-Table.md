@@ -87,7 +87,7 @@ Loot:
     Chance: 30
     MinAmount: 1
     MaxAmount: 5
-  Item5:
+  Item6:
     Type: item
     Material: GOLD_INGOT
     Chance: 30
