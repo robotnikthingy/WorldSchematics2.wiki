@@ -165,7 +165,7 @@ Here is an example item entry for the Skeleton Kings sword from MythicMobs
 Here is a full list of options which can be added to an item.
 
 ```yaml
-  Example item:
+  Exampleitem:
     Type: <ITEM/CRACKSHOTITEM/MYTHICMOBSITEM>
     Material: <Item Material>
     ID: <Item ID number>
