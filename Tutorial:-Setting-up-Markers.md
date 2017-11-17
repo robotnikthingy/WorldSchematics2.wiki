@@ -31,9 +31,12 @@ Blocks:
     properties: {}
 ```
 
-From here, we can do many different things with the Markers. Right now we can do the following:
+From here, we can do many different things with the Markers by giving them a different subtype. Right now we can do the following:
 
 Use markers to place Mobs or MythicMobs when the schematic is spawned
+
 Use markers to place Mob Spawners or MythicMobs spawners when the schematic is spawned
+
 Use markers to spawn other schematics at the markers location when the schematic is spawned
+
 Replace the markers with a different block when the schematic is spawned
