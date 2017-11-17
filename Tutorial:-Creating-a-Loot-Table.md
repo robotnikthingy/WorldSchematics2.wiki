@@ -101,4 +101,88 @@ Options:
 
 ```
 
-Rest of article still in progress
+# Adding a custom item to a Loot Table
+
+Loot tables can have items with custom Lore, data values, names, and other options
+
+Here is an example of a diamond sword with custom lore, name, and enchantments
+
+```yaml
+  AwesomeOverpoweredSword:
+    Type: item
+    Material: DIAMOND_SWORD
+    Display: "Overpowered Sword"
+    Lore:
+    -"KILLS EVERYTHING"
+    -"AHHHHHH"
+    #list of enchantments applied to the item and their level
+    Enchantments:
+    - DAMAGE_ALL:10
+    - DURABILITY:5
+    - KNOCKBACK:5
+    HideAttributes: true
+    Unbreakable: true
+    Chance: 1
+    MinAmount: 1
+    MaxAmount: 1
+```
+
+
+
+# Adding a weapon from CrackShot to a LootTable
+
+Loot tables can have weapons from crackshot in them as well if you have the CrackShot plugin installed on your server
+
+Here is an example item entry for a grenade from CrackShot
+
+```yaml
+  GrenadeItem:
+    Type: crackshotitem
+    Name: Grenade
+    Chance: 5
+    MinAmount: 1
+    MaxAmount: 3
+```
+
+# Adding an item from MythicMobs to a LootTable
+
+Loot tables can have items from MythicMobs in them if you have MythicMobs installed on your server
+
+Here is an example item entry for the Skeleton Kings sword from MythicMobs
+
+```yaml
+  #has a chance of putting 1 Skeleton King sword from MythicMobs in the chest
+  Mythicmobsitem:
+    Type: mythicmobsitem
+    Name: SkeletonKingSword
+    Chance: 20
+    MinAmount: 1
+    MaxAmount: 1
+```
+
+# Full list of options for items
+
+Here is a full list of options which can be added to an item.
+
+```yaml
+  Example item:
+    Type: <ITEM/CRACKSHOTITEM/MYTHICMOBSITEM>
+    Material: <Item Material>
+    ID: <Item ID number>
+    Data: <Item Data>
+    Display: <Custom Item Name>
+    Lore:
+    - <Lore Line 1>
+    - <Lore Line 2>
+    - <Lore Line 3>
+    Enchantments:
+    - <Enchantment:Enchantment level>
+    - <Enchantment:Enchantment level>
+    HideAttributes: <true/false>
+    Unbreakable: <true/false>
+    #used for player heads
+    PlayerTexture: <player name>
+    Chance: <chance>
+    MinAmount: <amount>
+    MaxAmount: <amount>
+```
