@@ -31,6 +31,16 @@ Blocks:
     properties: {}
 ```
 
+Here is some info on the options we see above
+
+**type** - Tells WorldSchematics that this is a marker
+
+**subtype** - Tells WorldSchematics what this marker will do. Can be set to: MOB, MOBSPAWNER, MYTHICMOB, MYTHICMOBSPAWNER, SCHEMATIC, BLOCK, NONE
+
+**x,y,z** - Tells WorldSchematics the location of the block in the schematic. Do not change this.
+
+**properties** - What this does changes depending on what type is set to. There are many options and they will be explained below.
+
 From here, we can do many different things with the Markers by giving them a different subtype. Right now we can do the following:
 
 
