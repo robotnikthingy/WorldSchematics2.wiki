@@ -27,15 +27,7 @@ Blocks:
     - ZOMBIE
 ```
 
-Here is some info on the options we see above
 
-**type** - Tells WorldSchematics that this is a marker
-
-**subtype** - Tells 
-
-**x,y,z** - Tells WorldSchematics the location of the block in the schematic. Do not change this.
-
-**properties** - What this does changes depending on what type is set to. There are many options and they will be explained below.
 
 ## properties section
 
