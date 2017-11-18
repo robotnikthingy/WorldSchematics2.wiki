@@ -33,7 +33,8 @@ Blocks:
 
 From here, we can do many different things with the Markers by giving them a different subtype. Right now we can do the following:
 
-Use markers to place Mobs or MythicMobs when the schematic is spawned
+
+[Use markers to place Mobs or MythicMobs when the schematic is spawned](https://github.com/robotnikthingy/WorldSchematics2/wiki/Tutorial:-Creating-a-schematic-which-creates-a-MythicMob-when-spawned)
 
 Use markers to place Mob Spawners or MythicMobs spawners when the schematic is spawned
 
