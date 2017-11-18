@@ -33,7 +33,7 @@ Blocks:
 
 The properties section is where you can add further options to customize the mob. For regular mobs, the following properties are available:
 
-amount: <number> - how much of this mob should we place at the marker
+amount: \<number\> - how much of this mob should we place at the marker
 
 
 example: the config below will spawn 5 zombies
@@ -86,9 +86,9 @@ Blocks:
 
 The properties section is where you can add further options to customize the mob. For MythicMobs, the following properties are available:
 
-moblevel: <level> - sets the level of the mob when spawned
+moblevel: \<level\> - sets the level of the mob when spawned
 
-amount: <number> - sets the amount of the mob which will be spawned
+amount: \<number\> - sets the amount of the mob which will be spawned
 
 ```yaml
   Marker2_MyMarkerTop:
