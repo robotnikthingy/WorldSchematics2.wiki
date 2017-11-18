@@ -3,7 +3,7 @@ You can use Markers to place Mobs or Mythicmobs which will be created when a Sch
 # Configuring the -blockdata.yml file to spawn a Mob
 Building on the example from the first tutorial, here is how we would set up the -blockdata config file to replace both markers to spawn a Zombie.
 
-By changing to subtype to MOB, we let the plugin know that we want that marker to be replaced by a mob when the schematic is created. Then we put the mob we want spawned in the mobslist section. If there is more than one mob listed, one mob will be chosen at random from the list
+By changing to subtype to MOB, we let the plugin know that we want that marker to be replaced by a mob when the schematic is created. Then we put the mob we want spawned in the mobs section. If there is more than one mob listed, one mob will be chosen at random from the list
 
 ```yaml
 Blocks:
