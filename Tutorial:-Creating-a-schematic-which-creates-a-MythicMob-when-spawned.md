@@ -87,8 +87,8 @@ Blocks:
     mobs:
     - SkeletalMinion
     properties:
-    - moblevel: 2
-    - amount: 5
+      moblevel: 2
+      amount: 5
 
 
 ```
