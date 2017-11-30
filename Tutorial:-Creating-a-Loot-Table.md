@@ -168,8 +168,8 @@ Here is a full list of options which can be added to an item.
   Exampleitem:
     Type: <ITEM/CRACKSHOTITEM/MYTHICMOBSITEM>
     Material: <Item Material>
-    ID: <Item ID number>
-    Data: <Item Data>
+    ID: <Item ID number> #Use if you want to use item ID number instead of material
+    Data: <Item Data> #Specifies the item data, or damage value if its an item that can be damaged.
     Display: <Custom Item Name>
     Lore:
     - <Lore Line 1>
