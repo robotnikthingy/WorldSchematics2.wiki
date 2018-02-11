@@ -51,6 +51,9 @@ biomelist:
   - PLAINS
   - DESERT
 
+#turns the biome whitelist into a blacklists
+biomeblacklistmode: false
+
 #blacklist of blocks which the schematic will not spawn on
 #if WhiteListMode is set to true, then this acts as a whitelist instead
 #Use block names from the Spigot material list found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
@@ -62,11 +65,16 @@ blacklist: []
 #  - STATIONARY_LAVA
 #  - STATIONARY_WATER
 
-#turns the blacklist into a whitelist
+#turns the block blacklist into a whitelist
 whitelistmode: false  
 
 #whether to paste air blocks from the schematic. If set to false, air blocks wont be pasted
 pasteair: true
+
+#whether a WorldGuard region will be automatically created around the schematic when it is spawned, and any flags that will be set.
+regionSettings:
+  createWorldGuardRegion: false
+  regionFlags: []
 
 #the maximum numbers of times this schematic can be spawned in the world
 #if set to 0, it has no limit
