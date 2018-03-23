@@ -42,7 +42,7 @@ So lets explain what these options we added do
 
 **Item1:** - this is just used by the plugin to tell it this is a stack of items we are adding. You can name it whatever you want, just make sure its not named the same as another item. For this example though, we will simply call it **Item1**
 
-**Type:** - This tells the plugin what type of item this is. Since this an item from regular Minecraft, we will put **item** here. Other options include **crackshotitem** and **mythicitem**, which tells the plugin this item is from crackshot of mythicmobs. More on this later.
+**Type:** - This tells the plugin what type of item this is. Since this an item from regular Minecraft, we will put **item** here. Other options include **crackshotitem** and **mythicmobcitem**, which tells the plugin this item is from crackshot of mythicmobs. More on this later.
 
 **Material:** - This determined what the item is. We used **DIAMOND_SWORD** since we want to use a diamond sword. This will accept any item listed in spigots list of Material items here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html  **Note**: If you want to use Item ID's instead, you can replace **Material:** with **ID:** and put an item ID in instead.
 
